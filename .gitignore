@@ -1,0 +1,13 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+
+# Signing keys and built apps never belong here.
+*.p12
+*.jks
+*.keystore
+keystore.properties
+*.apk
+*.aab
