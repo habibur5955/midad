@@ -40,8 +40,12 @@ The release build is only signed when the maker's key is present. The key isn't 
 
 The code's package is still `app.qalam`, from the app's first name.
 
-## Copyright
+## License
 
-© 2026 Habib. All rights reserved. See [LICENSE](LICENSE).
+Midad is open source under the [MIT License](LICENSE). You can use, change and share it, including on other platforms, as long as you keep the copyright and license notice.
+
+Everything you make with Midad is yours.
+
+© 2026 Habib
 
 Made by Habib · [SlashPie](https://slashpie.com) · info@slashpie.com

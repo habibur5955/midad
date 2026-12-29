@@ -33,9 +33,10 @@ import java.time.LocalDate
 internal object About {
     const val MAKER = "Habib · SlashPie"
     const val LINE = "Made with Midad, an app by $MAKER"
-    const val COPYRIGHT = "© 2026 Habib. All rights reserved."
+    const val COPYRIGHT = "© 2026 Habib."
     const val SITE = "https://slashpie.com"
     const val MAIL = "info@slashpie.com"
+    const val SOURCE = "https://github.com/habibur5955/midad"
     const val LICENCE = "https://www.apache.org/licenses/LICENSE-2.0"
 }
 
@@ -90,9 +91,10 @@ internal fun AboutScreen(store: ArtStore, desks: DeskStore, onDesk: (Desk) -> Un
                 Button({ save.launch("Midad backup ${LocalDate.now()}.zip") }) { Text("Back up all work") }
                 OutlinedButton({ open.launch(arrayOf("application/zip", "application/octet-stream", "application/x-zip-compressed")) }) { Text("Restore a backup") }
             }
-            Paragraph("Copyright", "${About.COPYRIGHT} Midad is free. You may use it and share the original file with anyone. You may not sell it, change it, or present it as your own.")
+            Paragraph("Copyright", "${About.COPYRIGHT} Midad is free and open source under the MIT License. You can use, change and share it, as long as you keep this copyright and license notice.")
+            TextButton({ context.open(Intent(Intent.ACTION_VIEW, Uri.parse(About.SOURCE)), onHint) }) { Text("Source code and license") }
             Text("Built with Kotlin, AndroidX and Jetpack Compose, used under the Apache License 2.0.", Modifier.fillMaxWidth(), fontSize = 12.sp, lineHeight = 17.sp, color = Muted)
-            TextButton({ context.open(Intent(Intent.ACTION_VIEW, Uri.parse(About.LICENCE)), onHint) }) { Text("Read that license") }
+            TextButton({ context.open(Intent(Intent.ACTION_VIEW, Uri.parse(About.LICENCE)), onHint) }) { Text("Read the Apache License") }
         }
     }
 }
