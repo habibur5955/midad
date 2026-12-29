@@ -6,6 +6,10 @@ Arabic and English calligraphy for Android tablets and phones. Midad means ink.
 
 It writes the way a flat reed pen does. Thick and thin come from the direction of your stroke, and pressure opens the nib if you want it to.
 
+**[Download the latest version](https://github.com/habibur5955/midad/releases/latest)**
+
+Open the page on your Android device, tap the `.apk` file under Assets, then open it to install. Android warns you because the app isn't from the Play Store.
+
 ## What it does
 
 - Arabic pens: Thuluth, Jali, Naskh, Diwani, Ruqah, Farsi, Kufi, Maghribi and Sunbuli
